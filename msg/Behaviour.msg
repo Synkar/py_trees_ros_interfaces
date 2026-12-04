@@ -12,6 +12,7 @@ uint8 SELECTOR = 3
 uint8 PARALLEL = 4
 uint8 CHOOSER = 5
 uint8 DECORATOR = 6
+uint8 COMPOSITE = 7
 
 # Blackbox Level - these must match py_trees.common.BlackBoxLevel
 uint8 BLACKBOX_LEVEL_DETAIL = 1
@@ -20,9 +21,9 @@ uint8 BLACKBOX_LEVEL_BIG_PICTURE = 3
 uint8 BLACKBOX_LEVEL_NOT_A_BLACKBOX = 4
 
 # Key Access Levels - these must match py_trees.common.Access
-string BLACKBOARD_ACCESS_READ = "r"
-string BLACKBOARD_ACCESS_WRITE = "w"
-string BLACKBOARD_ACCESS_EXCLUSIVE_WRITE = "x"
+string BLACKBOARD_ACCESS_READ = r
+string BLACKBOARD_ACCESS_WRITE = w
+string BLACKBOARD_ACCESS_EXCLUSIVE_WRITE = x
 
 # Name given to the behaviour on construction
 string name
